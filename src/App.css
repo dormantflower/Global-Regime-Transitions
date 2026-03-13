@@ -1,0 +1,112 @@
+/* Fade In/Out Animation for Smooth Transitions */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+/* Flow animation for Sankey paths */
+@keyframes drawPath {
+  from {
+    stroke-dashoffset: 1000;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Star pulsing animation for year marker */
+@keyframes starPulse {
+  0%, 100% {
+    opacity: 1;
+    r: 5;
+  }
+  50% {
+    opacity: 0.6;
+    r: 6;
+  }
+}
+
+/* Droplet animation for country highlighting */
+@keyframes dropletTrace {
+  0% {
+    opacity: 0;
+    r: 2;
+  }
+  50% {
+    opacity: 1;
+    r: 4;
+  }
+  100% {
+    opacity: 0;
+    r: 2;
+  }
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Button hover effects */
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* SVG path interactivity */
+path, rect {
+  transition: all 0.3s ease;
+}
+
+path:hover {
+  filter: brightness(1.2);
+}
+
+/* Card elevation */
+.MuiPaper-elevation2 {
+  transition: all 0.3s ease;
+}
+
+.MuiPaper-elevation2:hover {
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Typography animation */
+h1, h2, h3, h4, h5, h6 {
+  animation: fadeIn 0.8s ease-out;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+  svg {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  button {
+    width: 100%;
+    margin: 0.5rem 0;
+  }
+}
